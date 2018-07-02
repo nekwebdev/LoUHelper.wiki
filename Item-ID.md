@@ -1,4 +1,4 @@
-![Item ID](https://i.imgur.com/UHTds1f.png)
+![Item ID](https://i.imgur.com/zvh9V1w.png)
 
 **MAKES WINDOW ACTIVE.**
 
@@ -14,4 +14,4 @@ _Top Left_ is number 1 in the picture, _Bottom Right_ is number 2. You want the 
 
 _Container_ is number 3 in the picture, where to drag the identified items to. _Magnifying Glass_ is the hotkey for it in the hotkey bar
 
-TODO: Add a custom delay.
+You can add an extra Delay in ms if the routine plays too fast before it replays.
