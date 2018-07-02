@@ -17,3 +17,7 @@ Where the locked box is located in your bag. **Make sure you do not move your ba
 Click _Set_ and follow the pop ups. You can setup two locked boxes and it will alternate them.
 
 _Box Key_ is the hotkey for each locked box key in your hotkey bar.
+
+* _**Tolerance**_
+
+Raise this value 5 by 5 if you are sure you have the correct charge.bmp but still fail to relock the boxes. If it gets too high LoU Helper will think the locked box is always unlocked.
