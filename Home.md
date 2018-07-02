@@ -4,6 +4,8 @@ All actions that do not require to check the game window for an image or that ne
 
 For example as soon as Auto-Relog is checked it will make the game client active for a split second at the start of each loop. This is VERY annoying if you are doing something else on the computer. This is a limitation of AutoHotKey which is the system used for LoU Helper.
 
+There will be a note on each setting that will force the game client window to become active.
+
 To help you fine tune your delays, here is the order of the routines in the loop:
 
 Checks for Auto-Relog
