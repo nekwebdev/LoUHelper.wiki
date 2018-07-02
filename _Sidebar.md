@@ -31,8 +31,8 @@
 
 [[Item ID]]
 
-[[Custom]]
-
 [[Harvesting]]
+
+[[Custom]]
 
 [[Custom Hotkeys]]
