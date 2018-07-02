@@ -29,6 +29,8 @@
 
 [[Lockpicking]]
 
+[[Item ID]]
+
 [[Custom]]
 
 [[Harvesting]]
