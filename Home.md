@@ -1,0 +1,35 @@
+Welcome to the LoUHelper wiki!
+
+All actions that do not require to check the game window for an image or that needs to do a mouse click will be done *Minimized*. This means the game client will remain inactive.
+
+For example as soon as Auto-Relog is checked it will make the game client active for a split second at the start of each loop. This is VERY annoying if you are doing something else on the computer. This is a limitation of AutoHotKey which is the system used for LoU Helper.
+
+To help you fine tune your delays, here is the order of the routines in the loop:
+
+Checks for Auto-Relog
+
+Checks for Hiding, then Stealth
+
+Checks for Healing in the same order as the GUI:Bandages, Magic, Cure Pot, Cure Spell
+
+Checks for Physical and Magic attacks
+
+Checks for Animal Lore
+
+Checks for Music, then Provo, Peace, Discord
+
+Checks for Lockpicking
+
+Checks for Releasing a pet
+
+Checks for Taming
+
+Checks for Fishing
+
+Checks for Vet
+
+Checks for Item ID
+
+Checks for Custom
+
+Checks for Harvesting
