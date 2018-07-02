@@ -34,7 +34,7 @@ Checks for Auto-Relog
 
 Checks for Hiding, then Stealth
 
-Checks for Healing in the same order as the GUI:Bandages, Magic, Cure Pot, Cure Spell
+Checks for Healing in the same order as the GUI: Bandages, Magic, Cure Pot, Cure Spell
 
 Checks for Physical and Magic attacks
 
