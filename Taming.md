@@ -1,10 +1,27 @@
 ![Taming](https://i.imgur.com/dy8nkWD.png)
 
-This will be a tricky one because you will need to create your own release.bmp image for the Release routine to work.
+* _**Taming**_
 
-Release a pet in the game and take a screenshot of your entire screen with the PrintScreen key on your keyboard
-Open MS Paint and paste your clipboard, your screenshot should appear
-Use the magnifying glass to zoom into the pop up window as close as comfortable
-Use the Select Tool and select only the Ok part of the button
+_Taming Key_ is the hotkey where you have set the /custom hotkey for trytame.
 
-WIP
+You can add an extra _Delay_ in ms if the routine plays too fast before it replays.
+
+* _**Release**_
+
+**MAKES WINDOW ACTIVE.**
+
+You need a custom image to use this feature. [[Create release.bmp]]
+
+_Release Key_ is for the /custom hotkey for _say all release_.
+
+You can add an extra _Delay_ in ms if the routine plays too fast before it replays.
+
+* _**Lore**_
+
+_Lore Key_ will be for your Magnifying glass in the hotkey bar. It will then be used on your current target.
+
+You can add an extra _Delay_ in ms if the routine plays too fast before it replays.
+
+* _**Vet**_
+
+Will use the _All Kill_ hotkey and select the current target, wait for the specified Delay in ms, then use _All Stop_ hotkey.
