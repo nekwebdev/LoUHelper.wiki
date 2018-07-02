@@ -2,7 +2,7 @@ Note that if you change the game client resolution or interface scale you will n
 
 Release a pet to have the Release window displayed.
 
-1. Take a screen shot of the game client with the correct UI element visible. You can use the _Print Screen_ key.
+1. Take a screen shot of the game client with the Release window visible. You can use the _Print Screen_ key.
 
 2. Open _MSPaint_ and open or paste your screen shot.
 
