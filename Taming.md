@@ -28,4 +28,4 @@ Will use the _All Kill_ hotkey and select the current target, wait for the speci
 
 * _**Tolerance**_
 
-Raise this value 5 by 5 if you are sure you have the correct custom image but still fail to release. If it gets too high LoU Helper will see that Ok where it's not and randomly click the window.
+Raise this value 5 by 5 if you are sure you have the correct release.bmp but still fail to release. If it gets too high LoU Helper will see that Ok where it's not and randomly click the window.
