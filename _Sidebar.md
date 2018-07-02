@@ -35,4 +35,4 @@
 
 [[Custom]]
 
-[[Custom Hotkeys]]
+[[Custom hotkeys]]
