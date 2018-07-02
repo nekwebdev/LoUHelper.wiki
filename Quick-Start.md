@@ -1,10 +1,22 @@
-Welcome to the LoUHelper wiki!
+## Getting Started
+
+1. Download or clone the code into a folder.
+
+2. Make sure that you have [AutoHotkey](https://autohotkey.com/download/) installed.
+
+3. Run the .ahk file directly or compile it into a .exe file
+
+## General Information
+
+Choose different routines to add to your macro loop, adjust settings and hit Start!
 
 All actions that do not require to check the game window for an image or that needs to do a mouse click will be done *Minimized*. This means the game client will remain inactive.
 
 For example as soon as Auto-Relog is checked it will make the game client active for a split second at the start of each loop. This is VERY annoying if you are doing something else on the computer. This is a limitation of AutoHotKey which is the system used for LoU Helper.
 
 There will be a note on each setting that will force the game client window to become active.
+
+## Loop Order
 
 To help you fine tune your delays, here is the order of the routines in the loop:
 
