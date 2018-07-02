@@ -1,10 +1,18 @@
 ## Getting Started
 
+* Using the source code
+
 1. Download or clone the code into a folder.
 
 2. Make sure that you have [AutoHotkey](https://autohotkey.com/download/) installed.
 
 3. Run the .ahk file directly or compile it into a .exe file
+
+* Using the compiled binary
+
+1. Download the latest [release](https://github.com/nekwebdev/LoUHelper/releases)
+
+2. Run it in it's own folder as it will be extracting multiple files.
 
 ## General Information
 
