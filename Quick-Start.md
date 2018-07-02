@@ -18,6 +18,8 @@
 
 Choose different routines to add to your macro loop, adjust settings and hit Start!
 
+Make sure that you have checked all the default hotkeys in LoU Helper if you changed yours in game.
+
 All actions that do not require to check the game window for an image or that needs to do a mouse click will be done *Minimized*. This means the game client will remain inactive.
 
 For example as soon as Auto-Relog is checked it will make the game client active for a split second at the start of each loop. This is VERY annoying if you are doing something else on the computer. This is a limitation of AutoHotKey which is the system used for LoU Helper.
