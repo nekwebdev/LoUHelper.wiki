@@ -13,6 +13,7 @@ This is used to rename your Aria client. The **New** value is the one the loop w
 * _**Auto-Relog / Character # / Tolerance**_
 
 **MAKES WINDOW ACTIVE.**
+
 Choose the correct **Character Number** to connect with. If this is checked you can start the loop from the title screen.
 
 **Tolerance** can be raised 5 by 5 if LoU Helper has issues finding images for the autorelog.
