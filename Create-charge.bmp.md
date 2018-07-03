@@ -13,3 +13,5 @@ Start harvesting a tree or a mining node to have the charge bar displayed. You c
 ![Charge](https://i.imgur.com/avJTdhV.png)
 
 5. Click the _Crop_ button then _Save As_, choose _BMP_ and name it _charge.bmp_. It should be saved where LoUHelper files are.
+
+This is what the _charge.bmp_ should look like: ![charge](https://i.imgur.com/QNfKXSz.png)
