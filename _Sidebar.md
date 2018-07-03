@@ -8,6 +8,7 @@
 
 [[Create unidentified.bmp]]
 
+[[Donate]]
 
 # Settings
 
