@@ -10,6 +10,8 @@ Open a bag with only unidentified items in it and have the menu list visible.
 
 4. Use the _Select Tool_ and select only the unidentified text.
 
-![Unidentified](https://i.imgur.com/xpIJ6mO.png)
+![Bag](https://i.imgur.com/8gb5GXD.jpg)
+
+This is what the unidentified.bmp should look like: ![Unidentified](https://i.imgur.com/xpIJ6mO.png)
 
 5. Click the _Crop_ button then _Save As_, choose _BMP_ and name it _unidentified.bmp_. It should be saved where LoUHelper files are.
