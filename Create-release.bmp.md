@@ -13,3 +13,5 @@ Release a pet to have the Release window displayed.
 ![Ok](https://i.imgur.com/XjeqZYs.png)
 
 5. Click the _Crop_ button then _Save As_, choose _BMP_ and name it _release.bmp_. It should be saved where LoUHelper files are.
+
+This is what the release.bmp should look like: ![Release](https://i.imgur.com/U3wICml.png)
